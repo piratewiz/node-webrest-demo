@@ -7,7 +7,7 @@
   "dev": "tsnd --respawn --clear src/app.ts",
   "build": "rimraf ./dist && tsc",
   "migrate": "prisma migrate deploy",
-  "start": "node dist/index.js"
+  "start": "npm run prisma:migrate:prod && node dist/app.js"
 }
 ,
   "keywords": [],
